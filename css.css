@@ -1,0 +1,62 @@
+/* style.css */
+
+/* General Body Styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* Section Spacing */
+section {
+  padding: 60px 0;
+}
+
+/* Navbar Customization */
+.navbar {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Home Section Styling */
+#home {
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+}
+
+#home h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+#home .btn-primary {
+  background-color: #ffcc00;
+  border: none;
+  color: #000;
+  font-weight: 600;
+}
+
+#home .btn-primary:hover {
+  background-color: #e6b800;
+}
+
+/* About Section */
+#about {
+  background-color: #f8f9fa;
+}
+
+/* Volunteer Form Styling */
+#volunteer form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Footer Styling */
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
